@@ -1,10 +1,10 @@
 {
   "asOf": "2026-09-30",
   "source": "sec-edgar",
-  "generatedAt": "2026-11-16T15:47:12.657Z",
+  "generatedAt": "2026-11-23T18:09:02.071Z",
   "totals": {
     "funds": 56,
-    "dynamic": 35,
-    "manual": 21
+    "dynamic": 36,
+    "manual": 20
   }
 }
