@@ -6748,17 +6748,17 @@
     "name": "Wellington Management Group LLP",
     "cik": "0000902219",
     "reportDate": "2026-09-30",
-    "filingDate": "2026-11-16",
+    "filingDate": "2026-11-25",
     "holdings": [
-      {
-        "ticker": "NVDA",
-        "name": "NVIDIA CORPORATION",
-        "sector": "Technology",
-        "percent": 4.2
-      },
       {
         "ticker": "MSFT",
         "name": "MICROSOFT CORP",
+        "sector": "Technology",
+        "percent": 4.1
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA CORPORATION",
         "sector": "Technology",
         "percent": 4.1
       },
@@ -6870,12 +6870,6 @@
         "percent": 0.7
       },
       {
-        "ticker": "BRK.B",
-        "name": "BERKSHIRE HATHAWAY INC DEL",
-        "sector": "Financial",
-        "percent": 0.6
-      },
-      {
         "ticker": "H42097107",
         "name": "UBS GROUP AG",
         "percent": 0.6
@@ -6896,6 +6890,12 @@
         "ticker": "ELV",
         "name": "ELEVANCE HEALTH INC FORMERLY",
         "sector": "Healthcare",
+        "percent": 0.5
+      },
+      {
+        "ticker": "BRK.B",
+        "name": "BERKSHIRE HATHAWAY INC DEL",
+        "sector": "Financial",
         "percent": 0.5
       },
       {
@@ -6986,6 +6986,12 @@
         "percent": 0.4
       },
       {
+        "ticker": "XOM",
+        "name": "EXXONMOBIL HOLDINGS CORP",
+        "sector": "Energy",
+        "percent": 0.4
+      },
+      {
         "ticker": "FERG",
         "name": "FERGUSON ENTERPRISES INC",
         "sector": "Industrial",
@@ -7035,11 +7041,6 @@
         "ticker": "N07059210",
         "name": "ASML HLDG NV",
         "percent": 0.4
-      },
-      {
-        "ticker": "25537101",
-        "name": "AMERICAN ELEC PWR CO INC",
-        "percent": 0.3
       }
     ]
   },
