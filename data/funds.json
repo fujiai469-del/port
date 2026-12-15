@@ -2830,9 +2830,8 @@
         "percent": 0.8
       },
       {
-        "ticker": "AES",
+        "ticker": "00130H105",
         "name": "AES CORP",
-        "sector": "Energy",
         "percent": 0.8
       },
       {
@@ -4359,9 +4358,8 @@
         "percent": 0.4
       },
       {
-        "ticker": "AES",
+        "ticker": "00130H105",
         "name": "AES CORP",
-        "sector": "Energy",
         "percent": 0.3
       },
       {
@@ -6218,9 +6216,8 @@
         "percent": 1
       },
       {
-        "ticker": "TECH",
+        "ticker": "09073M104",
         "name": "BIO-TECHNE CORP",
-        "sector": "Healthcare",
         "percent": 0.9
       },
       {
