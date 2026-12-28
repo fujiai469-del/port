@@ -4325,8 +4325,9 @@
         "percent": 0.4
       },
       {
-        "ticker": "16411R208",
+        "ticker": "LNG",
         "name": "CHENIERE ENERGY INC",
+        "sector": "Energy",
         "percent": 0.4
       },
       {
@@ -5831,8 +5832,9 @@
         "percent": 0.8
       },
       {
-        "ticker": "G76279101",
+        "ticker": "ROIV",
         "name": "ROIVANT SCIENCES LTD",
+        "sector": "Healthcare",
         "percent": 0.8
       },
       {
@@ -6242,8 +6244,9 @@
         "percent": 0.7
       },
       {
-        "ticker": "G76279101",
+        "ticker": "ROIV",
         "name": "ROIVANT SCIENCES LTD",
+        "sector": "Healthcare",
         "percent": 0.7
       },
       {
